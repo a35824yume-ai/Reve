@@ -1,0 +1,721 @@
+@charset "UTF-8";
+
+body {
+    background-color: #F8F5F2;
+    font-family: "Noto Serif JP", serif;
+    width: 100%;
+    color: #333;
+    font-size: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+
+li {
+    list-style: none;
+}
+
+img {
+    width: 100%;
+    vertical-align: bottom;
+}
+
+
+section {
+    padding-block: 50px;
+}
+
+.section-title {
+    text-align: center;
+    color: #5A3E3E;
+    padding-top: 20px;
+    margin-bottom: 40px;
+    letter-spacing: .25rem;
+    font-size: 2rem;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 1px;
+    background: #56534f6c;
+    margin-top: 10px;
+    margin-inline: auto;
+}
+
+.page-title {
+    text-align: center;
+}
+
+.wrapper {
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.btn {
+    background-color: #5A3E3E;
+    color: #fff;
+    padding: 8px 30px;
+    display: inline-block;
+    margin-top: 50px;
+    transition: .3s;
+}
+
+.btn:hover {
+    opacity: .7;
+}
+
+/*fadein*/
+
+.fadein {
+    opacity: 0;
+    transition: all 1.5s;
+} 
+
+/*header*/
+
+.site-title {
+    width: 100px;
+}
+
+
+
+.header {
+    position: fixed;
+    z-index: 10;
+    background-color: #fff;
+    width: 100%;
+    height: 70px;
+}
+
+.header .wrapper {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 10px;
+    padding-inline: 2%;
+}
+
+.header ul {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+/*nav*/
+
+#nav a:hover {
+    opacity: .7;
+    transition: .5;
+}
+
+/*mainvisual*/
+
+.mainvisual {
+    width: 100%;
+    height: 90vh;
+    background-image: url(img/top.jpg);
+    background-size: cover;
+    position: relative;
+}
+
+.mainvisual .text {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    padding: 50px;
+    background-color: rgb(180 128 108 / 81%);
+    text-align: center;
+}
+
+.mainvisual .title {
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: .04em;
+}
+
+/*concept*/
+
+#concept {
+    padding-block: 100px;
+}
+
+#concept .wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.concept-img {
+    width: 50%;
+}
+
+.concept-text {
+    width: 50%;
+    margin-left: 70px;
+    font-size: 1rem;
+    line-height: 1.8;
+    letter-spacing: .05rem;
+    color: #555;
+}
+
+.concept-text p {
+    margin-bottom: 20px;
+}
+
+.concept-text span {
+    margin-right: 20px;
+}
+
+/*menu*/
+
+#menu {
+    background-color: #EFEAE6;
+    padding-block: 100px;
+    text-align: center;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu img {
+    width: 100%;
+    height: 45vh;
+    object-fit: cover;
+    opacity: .2;
+}
+
+.menu-list {
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(150, 111, 111, 0.412);
+    width: 23%;
+    position: relative;
+}
+
+.menu-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    padding-inline: 5%;
+}
+
+.menu-text p {
+    letter-spacing: .1rem;
+    margin-block: 20px;
+}
+
+.menu-text .price {
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.menu-title span {
+    display: block;
+}
+
+.menu-title .en {
+    font-size: 1.5rem;
+    letter-spacing: .1rem;
+}
+
+.menu-title .ja {
+    font-size: .9rem;
+}
+
+.menu-page {
+    padding-top: 120px;
+    text-align: center;
+}
+
+.page-title {
+    margin-bottom: 20px;
+    letter-spacing: .15rem;
+    color: #5A3E3E;
+    font-size: 1.7rem;
+}
+
+.page-title-bottom {
+    font-size: 1.25rem;
+}
+
+.menu-page p {
+    margin-bottom: 20px;
+}
+
+.menu-page-text {
+    letter-spacing: .15rem;
+}
+
+.page-menu-left {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    height: 450px;
+    margin-inline: auto;
+}
+
+.page-menu-right {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-around;
+    width: 100%;
+    height: 450px;
+    margin-inline: auto;
+}
+
+.page-menu-left img,
+.page-menu-right img {
+    width: 40%;
+    height: 65%;
+    object-fit: cover;
+}
+
+.page-menu-left .page-price {
+    margin-top: 50px;
+}
+
+.page-menu-right .page-price {
+    margin-top: 50px;
+}
+
+.page-price h3 span {
+    display: block;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.page-price h3 {
+    font-size: 1.4rem;
+    margin-bottom: 50px;
+    text-align: center;
+    letter-spacing: .1rem;
+}
+
+.page-price li {
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+.page-price ul li {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+.page-price ul li span {
+    text-align: left;
+}
+
+.menu-note {
+    text-align: center;
+}
+
+.menu-note ul {
+    display: inline-block;
+    border: 1px solid ;
+    padding: 20px;
+}
+
+.menu-note li{
+    text-align: left;
+}
+
+.menu-note p {
+    margin-block: 50px;
+}
+
+.menu-note .btn {
+    margin-bottom: 100px;
+}
+
+/*style*/
+
+#style {
+    padding-block: 80px;
+}
+
+#style ul {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100px;
+    gap: 20px;
+}
+
+#style li {
+    width: 33%;
+}
+
+#style img {
+    width: 100%;
+    height: 60vh;
+    object-fit: cover;
+    object-position: center 0;
+    opacity: .8;
+}
+
+#style img {
+    margin-bottom: 5px;
+}
+
+/*contact*/
+
+.top-contact {
+    height: 60vh;
+    background-image: url(img/contact.jpg);
+    background-size: cover;
+    text-align: center;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.top-contact .contact-text {
+    background: rgba(241, 240, 239, 0.85);
+    padding: 20px 60px;
+    z-index: 10;
+}
+
+.tel-text {
+    font-size: 1.35rem;
+    margin-block: 15px;
+}
+
+.tel-text span {
+    margin-right: 20px;
+}
+
+.page-contact {
+    padding-block: 100px;
+}
+
+.contact-form {
+    max-width: 500px;
+    margin-inline: auto;
+    text-align: center; 
+    margin-top: 50px;
+}
+
+.contact-form dt {
+    text-align: left;
+}
+
+
+.contact-form dd {
+    border: 1px solid #cac4c4;
+    width: 100%;
+    padding: 5px;
+    margin-bottom: 20px;
+}
+
+.contact-form  dd input {
+    width: 100%;
+} 
+
+.contact-form textarea  {
+    height: 20vh;
+    width: 100%;
+}
+
+form .btn {
+    padding: 10px 30px;
+}
+
+.btn input {
+    color: #fff;
+} 
+
+/*footer*/
+
+footer {
+    background-color: #5A3E3E;
+    color: azure;
+    padding-top: 50px;
+}
+
+footer .info {
+    width: fit-content;
+    margin-inline: auto;
+    letter-spacing: .08rem;
+}
+
+footer small {
+    display: block;
+    text-align: center;
+    padding-block: 20px;
+}
+
+
+/*レスポンシブ*/
+
+@media (max-width: 768px) {
+
+    .wrapper {
+        margin-inline: 30px;
+    }
+
+    .concept-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .concept-text {
+        font-size: .9rem;
+    }
+
+    .menu {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 50px;
+    }
+
+    .menu-list {
+        width: 100%;
+    }
+
+    .menu-text p {
+        text-align: left;
+    }
+}
+
+@media (max-width: 700px) {
+
+/*header*/
+    .header .wrapper {
+        padding-inline: 0;
+    }
+
+/*ハンバーガーメニュー*/
+
+    .hamburger {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        width: 30px;
+        height: 30px;
+        cursor: pointer;
+        transition: all .5s;
+        z-index: 20;
+        }
+
+    .hamburger span {
+        display: block; 
+        width: 100%;
+        height: 2px;
+        background-color: #333;
+        transition: all .5s;
+        position: relative; 
+    }
+
+    .hamburger span:nth-child(1) {
+        top: 4px;
+    }
+
+    .hamburger span:nth-child(2) {
+        top: 10px;
+    }
+
+    .hamburger span:nth-child(3) {
+        top: 16px;
+    }
+
+    .open .hamburger span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .open .hamburger span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .open .hamburger span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    #nav {
+        width: 100%;
+        height: 100vh;
+        background-color: #eadfdfe5;
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        z-index: 20;
+        opacity: 0;
+        text-align: center;
+        visibility: hidden; 
+        transition: all .5s ease;
+    }
+
+    .open #nav {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    #nav ul {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        margin-top: 100px;
+    }
+
+/*mainvisual*/
+    .mainvisual {
+        background-size: cover;
+        background-position: 60% top;
+    }
+
+
+/*concept*/
+    #concept .wrapper {
+        display: flex;
+        flex-direction: column;
+        
+    }
+
+    .concept-img {
+        width: 100%;
+        display: block;
+        margin-inline: auto;
+    }
+
+    .concept-text {
+        width: 100%;
+        margin-inline: auto;
+        margin-top: 10px;
+    }
+
+/*menu*/
+    #menu {
+        padding-block: 60px;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .menu-list {
+        width: 100%;
+        margin-bottom: 50px;
+    }
+
+    .menu-page-text {
+        text-align: left;
+    }
+
+    .page-menu-left,
+    .page-menu-right {
+        display: flex;
+        flex-direction: column;
+        margin-block: 120px;
+    }
+
+    .page-menu-left img,
+    .page-menu-right img {
+        width: 100%;
+    }
+
+    .page-menu-left .page-price,
+    .page-menu-right .page-price {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+
+    .page-price h3 span  {
+        display: block;
+        text-align: center;
+    }
+
+/*style*/
+
+    #style img {
+        width: 100%;
+        height: 100%;
+    }
+
+    #style ul {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #style li {
+        width: 100%;
+        margin-bottom: 25px;
+    }
+
+/*contact*/
+    .contact-text .btn {
+        margin-top: 15px;
+    }
+
+/*footer*/
+    footer {
+        font-size: .8rem;
+    }
+}
+
+@media (max-width:500px) {
+
+    section  {
+        padding-block: 0;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .mainvisual .text {
+        padding: 20px;
+    }
+
+    .mainvisual .title {
+        font-size: 1.25rem;
+    }
+}
+
+@media (max-width:400px) {
+
+    .concept-text span {
+        margin-right: 12px;
+    }
+
+    .menu-page-text {
+        margin-top: 35px;
+        margin-bottom: 0;
+    }
+
+    .menu-note p {
+        text-align: left;
+        margin-inline: 30px;
+    }
+
+    .top-contact .contact-text {
+        font-size: 1rem;
+        padding: 0 30px 25px 30px;
+    }
+}
+
+@media (max-width:370px) {
+    .mainvisual .text {
+        font-size: 1rem;
+        left: 25%;
+        padding: 10px;
+    }
+
+    .page-price ul li {
+        font-size: 1rem;
+    }
+
+    .contact-text .btn {
+        padding: 5px 10px;
+    }
+}
